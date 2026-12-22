@@ -71,7 +71,7 @@ To launch the emulator
 
 **NOTE** 
 Every test contains an invalid instruction to terminate the emulator, otherwise it would never end. 
-The illegal instruction causes an exception "attempt to write read only location".
+The illegal instruction causes an exception "Exception in memory stage: try to write read only location".
 To know whether the program terminates for this reason or not, use test/check_correctness.py.
 For more info see test/README.md
 
